@@ -2,6 +2,7 @@
 using System.Configuration;
 using System.Data;
 using System.Data.SqlClient;
+using System.Threading;
 using System.Windows.Forms;
 
 namespace OyunKafeOtomasyon
@@ -25,10 +26,16 @@ namespace OyunKafeOtomasyon
                     baglanti.Open();
                     if (baglanti.State == ConnectionState.Open)
                     {
-                        MessageBox.Show("Oyun Kafe Veritabanı Bağlantısı Başarılı!",
+                        MessageBox.Show("Oyun Kafe Veritabanı Bağlantısı Başarılı! 1 saniye sonra yönlendiriliyorsunuz.",
                             "Bağlantı AÇIK", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     }
                 }
+
+                Thread.Sleep(1000);
+                Form_AnaMenu anaMenu = new Form_AnaMenu();
+                this.Hide();
+                anaMenu.ShowDialog();
+                this.Close();
             }
             catch (Exception ex)
             {

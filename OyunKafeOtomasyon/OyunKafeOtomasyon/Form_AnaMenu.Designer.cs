@@ -15,155 +15,259 @@
 
         private void InitializeComponent()
         {
-            this.tabControl1 = new System.Windows.Forms.TabControl();
-            this.tab_musteriler = new System.Windows.Forms.TabPage();
-            this.lbl_m_ad = new System.Windows.Forms.Label();
-            this.lbl_m_soyad = new System.Windows.Forms.Label();
-            this.lbl_m_tel = new System.Windows.Forms.Label();
-            this.lbl_m_uyelik = new System.Windows.Forms.Label();
-            this.txt_m_ad = new System.Windows.Forms.TextBox();
-            this.txt_m_soyad = new System.Windows.Forms.TextBox();
-            this.msk_m_tel = new System.Windows.Forms.MaskedTextBox();
-            this.cmb_m_uyelik = new System.Windows.Forms.ComboBox();
-            this.btn_m_ekle = new System.Windows.Forms.Button();
-            this.btn_m_listele = new System.Windows.Forms.Button();
-            this.btn_m_guncelle_baslat = new System.Windows.Forms.Button();
-            this.btn_m_guncelle = new System.Windows.Forms.Button();
-            this.btn_m_sil = new System.Windows.Forms.Button();
-            this.dgv_musteriler = new System.Windows.Forms.DataGridView();
+            this.components = new System.ComponentModel.Container();
+            this.pnl_sidebar = new System.Windows.Forms.Panel();
+            this.pnl_logo = new System.Windows.Forms.Panel();
+            this.lbl_logo_baslik = new System.Windows.Forms.Label();
+            this.lbl_logo_alt = new System.Windows.Forms.Label();
+            this.pnl_logo_line = new System.Windows.Forms.Panel();
+            this.pnl_nav_container = new System.Windows.Forms.Panel();
+            this.pnl_active_indicator = new System.Windows.Forms.Panel();
+            this.btn_nav_dashboard = new System.Windows.Forms.Button();
+            this.btn_nav_musteriler = new System.Windows.Forms.Button();
+            this.btn_nav_oyunturleri = new System.Windows.Forms.Button();
+            this.btn_nav_masalar = new System.Windows.Forms.Button();
+            this.btn_nav_urunler = new System.Windows.Forms.Button();
+            this.btn_nav_oturumlar = new System.Windows.Forms.Button();
+            this.btn_nav_raporlar = new System.Windows.Forms.Button();
+            this.btn_nav_loglar = new System.Windows.Forms.Button();
+            this.btn_nav_cikis = new System.Windows.Forms.Button();
+            this.pnl_main = new System.Windows.Forms.Panel();
+            this.pnl_header = new System.Windows.Forms.Panel();
+            this.pnl_header_line = new System.Windows.Forms.Panel();
+            this.lbl_sayfa_baslik = new System.Windows.Forms.Label();
+            this.lbl_sayfa_altbaslik = new System.Windows.Forms.Label();
+            this.lbl_db_durum = new System.Windows.Forms.Label();
+            this.lbl_saat = new System.Windows.Forms.Label();
+            this.pnl_content = new System.Windows.Forms.Panel();
+            this.tmr_saat = new System.Windows.Forms.Timer(this.components);
 
-            this.tabControl1.SuspendLayout();
-            this.tab_musteriler.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_musteriler)).BeginInit();
+            this.pnl_sidebar.SuspendLayout();
+            this.pnl_logo.SuspendLayout();
+            this.pnl_nav_container.SuspendLayout();
+            this.pnl_main.SuspendLayout();
+            this.pnl_header.SuspendLayout();
             this.SuspendLayout();
 
-            // tabControl1
-            this.tabControl1.Controls.Add(this.tab_musteriler);
-            this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabControl1.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            this.tabControl1.Location = new System.Drawing.Point(0, 0);
-            this.tabControl1.Name = "tabControl1";
-            this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(960, 540);
+            // 
+            // pnl_sidebar
+            // 
+            this.pnl_sidebar.BackColor = System.Drawing.Color.FromArgb(14, 17, 26);
+            this.pnl_sidebar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.pnl_sidebar.Name = "pnl_sidebar";
+            this.pnl_sidebar.Width = 235;
+            this.pnl_sidebar.Controls.Add(this.pnl_nav_container);
+            this.pnl_sidebar.Controls.Add(this.btn_nav_cikis);
+            this.pnl_sidebar.Controls.Add(this.pnl_logo);
 
-            // tab_musteriler
-            this.tab_musteriler.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.tab_musteriler.Controls.Add(this.dgv_musteriler);
-            this.tab_musteriler.Controls.Add(this.btn_m_sil);
-            this.tab_musteriler.Controls.Add(this.btn_m_guncelle);
-            this.tab_musteriler.Controls.Add(this.btn_m_guncelle_baslat);
-            this.tab_musteriler.Controls.Add(this.btn_m_listele);
-            this.tab_musteriler.Controls.Add(this.btn_m_ekle);
-            this.tab_musteriler.Controls.Add(this.cmb_m_uyelik);
-            this.tab_musteriler.Controls.Add(this.msk_m_tel);
-            this.tab_musteriler.Controls.Add(this.txt_m_soyad);
-            this.tab_musteriler.Controls.Add(this.txt_m_ad);
-            this.tab_musteriler.Controls.Add(this.lbl_m_uyelik);
-            this.tab_musteriler.Controls.Add(this.lbl_m_tel);
-            this.tab_musteriler.Controls.Add(this.lbl_m_soyad);
-            this.tab_musteriler.Controls.Add(this.lbl_m_ad);
-            this.tab_musteriler.Location = new System.Drawing.Point(4, 25);
-            this.tab_musteriler.Name = "tab_musteriler";
-            this.tab_musteriler.Size = new System.Drawing.Size(952, 511);
-            this.tab_musteriler.Text = "Müşteri Yönetimi";
+            // 
+            // pnl_logo
+            // 
+            this.pnl_logo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_logo.Height = 84;
+            this.pnl_logo.Controls.Add(this.pnl_logo_line);
+            this.pnl_logo.Controls.Add(this.lbl_logo_alt);
+            this.pnl_logo.Controls.Add(this.lbl_logo_baslik);
 
-            // Labels
-            this.lbl_m_ad.AutoSize = true;
-            this.lbl_m_ad.Location = new System.Drawing.Point(25, 30);
-            this.lbl_m_ad.Text = "Müşteri Adı:";
+            this.lbl_logo_baslik.AutoSize = true;
+            this.lbl_logo_baslik.Font = new System.Drawing.Font("Segoe UI", 13.5F, System.Drawing.FontStyle.Bold);
+            this.lbl_logo_baslik.ForeColor = System.Drawing.Color.FromArgb(0, 184, 148);
+            this.lbl_logo_baslik.Location = new System.Drawing.Point(20, 18);
+            this.lbl_logo_baslik.Text = "🎮 OYUN KAFE";
 
-            this.lbl_m_soyad.AutoSize = true;
-            this.lbl_m_soyad.Location = new System.Drawing.Point(25, 70);
-            this.lbl_m_soyad.Text = "Müşteri Soyadı:";
+            this.lbl_logo_alt.AutoSize = true;
+            this.lbl_logo_alt.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Regular);
+            this.lbl_logo_alt.ForeColor = System.Drawing.Color.FromArgb(130, 144, 165);
+            this.lbl_logo_alt.Location = new System.Drawing.Point(24, 48);
+            this.lbl_logo_alt.Text = "VTYS Yönetim Otomasyonu";
 
-            this.lbl_m_tel.AutoSize = true;
-            this.lbl_m_tel.Location = new System.Drawing.Point(25, 110);
-            this.lbl_m_tel.Text = "Telefon:";
+            this.pnl_logo_line.BackColor = System.Drawing.Color.FromArgb(30, 38, 56);
+            this.pnl_logo_line.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnl_logo_line.Height = 1;
 
-            this.lbl_m_uyelik.AutoSize = true;
-            this.lbl_m_uyelik.Location = new System.Drawing.Point(25, 150);
-            this.lbl_m_uyelik.Text = "Üyelik Tipi:";
+            // 
+            // pnl_nav_container
+            // 
+            this.pnl_nav_container.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_nav_container.Padding = new System.Windows.Forms.Padding(0, 12, 0, 0);
+            this.pnl_nav_container.Controls.Add(this.pnl_active_indicator);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_loglar);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_raporlar);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_oturumlar);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_urunler);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_masalar);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_oyunturleri);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_musteriler);
+            this.pnl_nav_container.Controls.Add(this.btn_nav_dashboard);
 
-            // Inputs
-            this.txt_m_ad.Location = new System.Drawing.Point(140, 27);
-            this.txt_m_ad.Size = new System.Drawing.Size(180, 24);
+            this.pnl_active_indicator.BackColor = System.Drawing.Color.FromArgb(0, 184, 148);
+            this.pnl_active_indicator.Location = new System.Drawing.Point(0, 58);
+            this.pnl_active_indicator.Size = new System.Drawing.Size(4, 46);
 
-            this.txt_m_soyad.Location = new System.Drawing.Point(140, 67);
-            this.txt_m_soyad.Size = new System.Drawing.Size(180, 24);
+            // Nav Buttons
+            this.btn_nav_dashboard.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_dashboard.Height = 46;
+            this.btn_nav_dashboard.Name = "btn_nav_dashboard";
+            this.btn_nav_dashboard.Text = "📊   Dashboard";
+            this.btn_nav_dashboard.Click += new System.EventHandler(this.btn_nav_dashboard_Click);
 
-            this.msk_m_tel.Location = new System.Drawing.Point(140, 107);
-            this.msk_m_tel.Mask = "(999) 999 99 99";
-            this.msk_m_tel.Size = new System.Drawing.Size(180, 24);
+            this.btn_nav_musteriler.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_musteriler.Height = 46;
+            this.btn_nav_musteriler.Name = "btn_nav_musteriler";
+            this.btn_nav_musteriler.Text = "👥   Müşteriler";
+            this.btn_nav_musteriler.Click += new System.EventHandler(this.btn_nav_musteriler_Click);
 
-            this.cmb_m_uyelik.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmb_m_uyelik.Items.AddRange(new object[] { "Standart", "VIP" });
-            this.cmb_m_uyelik.Location = new System.Drawing.Point(140, 147);
-            this.cmb_m_uyelik.Size = new System.Drawing.Size(180, 24);
+            this.btn_nav_oyunturleri.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_oyunturleri.Height = 46;
+            this.btn_nav_oyunturleri.Name = "btn_nav_oyunturleri";
+            this.btn_nav_oyunturleri.Text = "🕹️   Oyun Türleri";
+            this.btn_nav_oyunturleri.Click += new System.EventHandler(this.btn_nav_oyunturleri_Click);
 
-            // Buttons
-            this.btn_m_ekle.Location = new System.Drawing.Point(25, 200);
-            this.btn_m_ekle.Size = new System.Drawing.Size(140, 35);
-            this.btn_m_ekle.Text = "KAYDET";
-            this.btn_m_ekle.Click += new System.EventHandler(this.btn_m_ekle_Click);
+            this.btn_nav_masalar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_masalar.Height = 46;
+            this.btn_nav_masalar.Name = "btn_nav_masalar";
+            this.btn_nav_masalar.Text = "🖥️   Masa Yönetimi";
+            this.btn_nav_masalar.Click += new System.EventHandler(this.btn_nav_masalar_Click);
 
-            this.btn_m_listele.Location = new System.Drawing.Point(180, 200);
-            this.btn_m_listele.Size = new System.Drawing.Size(140, 35);
-            this.btn_m_listele.Text = "LİSTELE";
-            this.btn_m_listele.Click += new System.EventHandler(this.btn_m_listele_Click);
+            this.btn_nav_urunler.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_urunler.Height = 46;
+            this.btn_nav_urunler.Name = "btn_nav_urunler";
+            this.btn_nav_urunler.Text = "☕   Kafe Ürünleri";
+            this.btn_nav_urunler.Click += new System.EventHandler(this.btn_nav_urunler_Click);
 
-            this.btn_m_guncelle_baslat.Location = new System.Drawing.Point(25, 245);
-            this.btn_m_guncelle_baslat.Size = new System.Drawing.Size(140, 35);
-            this.btn_m_guncelle_baslat.Text = "Güncelleme Başlat";
-            this.btn_m_guncelle_baslat.Click += new System.EventHandler(this.btn_m_guncelle_baslat_Click);
+            this.btn_nav_oturumlar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_oturumlar.Height = 46;
+            this.btn_nav_oturumlar.Name = "btn_nav_oturumlar";
+            this.btn_nav_oturumlar.Text = "⏱️   Oturum & Satış";
+            this.btn_nav_oturumlar.Click += new System.EventHandler(this.btn_nav_oturumlar_Click);
 
-            this.btn_m_guncelle.Location = new System.Drawing.Point(180, 245);
-            this.btn_m_guncelle.Size = new System.Drawing.Size(140, 35);
-            this.btn_m_guncelle.Text = "GÜNCELLE";
-            this.btn_m_guncelle.Click += new System.EventHandler(this.btn_m_guncelle_Click);
+            this.btn_nav_raporlar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_raporlar.Height = 46;
+            this.btn_nav_raporlar.Name = "btn_nav_raporlar";
+            this.btn_nav_raporlar.Text = "📈   Raporlar & Analiz";
+            this.btn_nav_raporlar.Click += new System.EventHandler(this.btn_nav_raporlar_Click);
 
-            this.btn_m_sil.Location = new System.Drawing.Point(25, 290);
-            this.btn_m_sil.Size = new System.Drawing.Size(295, 35);
-            this.btn_m_sil.Text = "SEÇİLİ MÜŞTERİYİ SİL";
-            this.btn_m_sil.Click += new System.EventHandler(this.btn_m_sil_Click);
+            this.btn_nav_loglar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.btn_nav_loglar.Height = 46;
+            this.btn_nav_loglar.Name = "btn_nav_loglar";
+            this.btn_nav_loglar.Text = "📜   İşlem Logları";
+            this.btn_nav_loglar.Click += new System.EventHandler(this.btn_nav_loglar_Click);
 
-            // DataGridView
-            this.dgv_musteriler.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.dgv_musteriler.BackgroundColor = System.Drawing.Color.White;
-            this.dgv_musteriler.Location = new System.Drawing.Point(345, 27);
-            this.dgv_musteriler.ReadOnly = true;
-            this.dgv_musteriler.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgv_musteriler.Size = new System.Drawing.Size(585, 450);
+            // Exit Button
+            this.btn_nav_cikis.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.btn_nav_cikis.Height = 48;
+            this.btn_nav_cikis.Name = "btn_nav_cikis";
+            this.btn_nav_cikis.Text = "🚪   Çıkış Yap";
+            this.btn_nav_cikis.Click += new System.EventHandler(this.btn_nav_cikis_Click);
 
+            // 
+            // pnl_main
+            // 
+            this.pnl_main.BackColor = System.Drawing.Color.FromArgb(18, 22, 33);
+            this.pnl_main.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_main.Controls.Add(this.pnl_content);
+            this.pnl_main.Controls.Add(this.pnl_header);
+
+            // 
+            // pnl_header
+            // 
+            this.pnl_header.BackColor = System.Drawing.Color.FromArgb(22, 27, 41);
+            this.pnl_header.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_header.Height = 66;
+            this.pnl_header.Controls.Add(this.lbl_saat);
+            this.pnl_header.Controls.Add(this.lbl_db_durum);
+            this.pnl_header.Controls.Add(this.lbl_sayfa_altbaslik);
+            this.pnl_header.Controls.Add(this.lbl_sayfa_baslik);
+            this.pnl_header.Controls.Add(this.pnl_header_line);
+
+            this.pnl_header_line.BackColor = System.Drawing.Color.FromArgb(36, 46, 68);
+            this.pnl_header_line.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnl_header_line.Height = 1;
+
+            this.lbl_sayfa_baslik.AutoSize = true;
+            this.lbl_sayfa_baslik.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
+            this.lbl_sayfa_baslik.ForeColor = System.Drawing.Color.FromArgb(245, 246, 250);
+            this.lbl_sayfa_baslik.Location = new System.Drawing.Point(22, 10);
+            this.lbl_sayfa_baslik.Text = "Müşteri Yönetimi";
+
+            this.lbl_sayfa_altbaslik.AutoSize = true;
+            this.lbl_sayfa_altbaslik.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Regular);
+            this.lbl_sayfa_altbaslik.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
+            this.lbl_sayfa_altbaslik.Location = new System.Drawing.Point(24, 38);
+            this.lbl_sayfa_altbaslik.Text = "Stored Procedure tabanlı müşteri kayıt ve üyelik işlemleri";
+
+            this.lbl_db_durum.AutoSize = true;
+            this.lbl_db_durum.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
+            this.lbl_db_durum.ForeColor = System.Drawing.Color.FromArgb(0, 184, 148);
+            this.lbl_db_durum.Location = new System.Drawing.Point(820, 14);
+            this.lbl_db_durum.Text = "● OyunKafeDB Bağlı";
+
+            this.lbl_saat.AutoSize = true;
+            this.lbl_saat.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Regular);
+            this.lbl_saat.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
+            this.lbl_saat.Location = new System.Drawing.Point(820, 36);
+            this.lbl_saat.Text = "15.12.2026 • 00:00:00";
+
+            // 
+            // pnl_content
+            // 
+            this.pnl_content.BackColor = System.Drawing.Color.FromArgb(18, 22, 33);
+            this.pnl_content.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_content.Name = "pnl_content";
+
+            // 
+            // tmr_saat
+            // 
+            this.tmr_saat.Interval = 1000;
+            this.tmr_saat.Tick += new System.EventHandler(this.tmr_saat_Tick);
+
+            // 
             // Form_AnaMenu
-            this.ClientSize = new System.Drawing.Size(960, 540);
-            this.Controls.Add(this.tabControl1);
+            // 
+            this.BackColor = System.Drawing.Color.FromArgb(18, 22, 33);
+            this.ClientSize = new System.Drawing.Size(1220, 720);
+            this.MinimumSize = new System.Drawing.Size(1060, 640);
+            this.Controls.Add(this.pnl_main);
+            this.Controls.Add(this.pnl_sidebar);
             this.Name = "Form_AnaMenu";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Oyun Kafe Otomasyonu - Yönetim Paneli";
+            this.Text = "Oyun Kafe Otomasyonu — Yönetim Paneli";
             this.Load += new System.EventHandler(this.Form_AnaMenu_Load);
 
-            this.tabControl1.ResumeLayout(false);
-            this.tab_musteriler.ResumeLayout(false);
-            this.tab_musteriler.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_musteriler)).EndInit();
+            this.pnl_sidebar.ResumeLayout(false);
+            this.pnl_logo.ResumeLayout(false);
+            this.pnl_logo.PerformLayout();
+            this.pnl_nav_container.ResumeLayout(false);
+            this.pnl_main.ResumeLayout(false);
+            this.pnl_header.ResumeLayout(false);
+            this.pnl_header.PerformLayout();
             this.ResumeLayout(false);
         }
 
-        private System.Windows.Forms.TabControl tabControl1;
-        private System.Windows.Forms.TabPage tab_musteriler;
-        private System.Windows.Forms.Label lbl_m_ad;
-        private System.Windows.Forms.Label lbl_m_soyad;
-        private System.Windows.Forms.Label lbl_m_tel;
-        private System.Windows.Forms.Label lbl_m_uyelik;
-        private System.Windows.Forms.TextBox txt_m_ad;
-        private System.Windows.Forms.TextBox txt_m_soyad;
-        private System.Windows.Forms.MaskedTextBox msk_m_tel;
-        private System.Windows.Forms.ComboBox cmb_m_uyelik;
-        private System.Windows.Forms.Button btn_m_ekle;
-        private System.Windows.Forms.Button btn_m_listele;
-        private System.Windows.Forms.Button btn_m_guncelle_baslat;
-        private System.Windows.Forms.Button btn_m_guncelle;
-        private System.Windows.Forms.Button btn_m_sil;
-        private System.Windows.Forms.DataGridView dgv_musteriler;
+        private System.Windows.Forms.Panel pnl_sidebar;
+        private System.Windows.Forms.Panel pnl_logo;
+        private System.Windows.Forms.Label lbl_logo_baslik;
+        private System.Windows.Forms.Label lbl_logo_alt;
+        private System.Windows.Forms.Panel pnl_logo_line;
+        private System.Windows.Forms.Panel pnl_nav_container;
+        private System.Windows.Forms.Panel pnl_active_indicator;
+        private System.Windows.Forms.Button btn_nav_dashboard;
+        private System.Windows.Forms.Button btn_nav_musteriler;
+        private System.Windows.Forms.Button btn_nav_oyunturleri;
+        private System.Windows.Forms.Button btn_nav_masalar;
+        private System.Windows.Forms.Button btn_nav_urunler;
+        private System.Windows.Forms.Button btn_nav_oturumlar;
+        private System.Windows.Forms.Button btn_nav_raporlar;
+        private System.Windows.Forms.Button btn_nav_loglar;
+        private System.Windows.Forms.Button btn_nav_cikis;
+        private System.Windows.Forms.Panel pnl_main;
+        private System.Windows.Forms.Panel pnl_header;
+        private System.Windows.Forms.Panel pnl_header_line;
+        private System.Windows.Forms.Label lbl_sayfa_baslik;
+        private System.Windows.Forms.Label lbl_sayfa_altbaslik;
+        private System.Windows.Forms.Label lbl_db_durum;
+        private System.Windows.Forms.Label lbl_saat;
+        private System.Windows.Forms.Panel pnl_content;
+        private System.Windows.Forms.Timer tmr_saat;
     }
 }

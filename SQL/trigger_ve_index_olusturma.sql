@@ -1,22 +1,6 @@
-/*
-================================================================================
-  OyunKafeOtomasyonu - Faz 2 (Adım 2 / 4)
-  Dosya: 02_trigger_ve_index_olusturma.sql
-  Açıklama:
-    - 4 Adet Trigger (Otomatik stok düşümü/iadesi, stok düzeltme ve Table_IslemLog kaydı)
-    - 6 Adet Non-Clustered Index (FK, arama ve raporlama performansı için)
-  Not: SSMS'de bu dosyayı 01_stored_procedure_tum_tablolar.sql'den SONRA çalıştırınız.
-================================================================================
-*/
-
 USE OyunKafeDB;
 GO
 
-/* ============================================================================
-   BÖLÜM 1: TRIGGER'LAR
-   ============================================================================ */
-
--- 1) Oturum eklendiğinde ürün stoğunu otomatik düşürür ve Table_IslemLog'a yazar
 IF OBJECT_ID(N'dbo.trg_Oturum_Ekle_StokDus_Ve_Logla', N'TR') IS NOT NULL
     DROP TRIGGER dbo.trg_Oturum_Ekle_StokDus_Ve_Logla;
 GO
@@ -27,7 +11,6 @@ AS
 BEGIN
     SET NOCOUNT ON;
 
-    -- Çoklu satır eklemelerini destekleyecek şekilde ürün bazında toplam adet düşümü
     ;WITH SatisOzet AS (
         SELECT urun_id, SUM(CAST(urun_adet AS INT)) AS toplam_adet
         FROM inserted
@@ -39,7 +22,6 @@ BEGIN
     FROM dbo.Table_KafeUrunleri u
     INNER JOIN SatisOzet s ON u.urun_id = s.urun_id;
 
-    -- Negatif stok koruması
     IF EXISTS (
         SELECT 1
         FROM dbo.Table_KafeUrunleri u
@@ -52,7 +34,7 @@ BEGIN
         RETURN;
     END;
 
-    -- İşlem log kaydı
+
     INSERT INTO dbo.Table_IslemLog (urun_id, islem_tipi, aciklama)
     SELECT
         i.urun_id,
@@ -68,7 +50,6 @@ BEGIN
 END;
 GO
 
--- 2) Oturum güncellendiğinde ürün veya adet değişmişse stok farkını düzeltir ve loglar
 IF OBJECT_ID(N'dbo.trg_Oturum_Guncelle_StokDuzelt_Ve_Logla', N'TR') IS NOT NULL
     DROP TRIGGER dbo.trg_Oturum_Guncelle_StokDuzelt_Ve_Logla;
 GO
@@ -125,7 +106,6 @@ BEGIN
 END;
 GO
 
--- 3) Oturum silindiğinde satılan ürün adedini stoğa iade eder ve loglar
 IF OBJECT_ID(N'dbo.trg_Oturum_Sil_StokIade_Ve_Logla', N'TR') IS NOT NULL
     DROP TRIGGER dbo.trg_Oturum_Sil_StokIade_Ve_Logla;
 GO
@@ -161,9 +141,6 @@ BEGIN
 END;
 GO
 
--- 4) Kafe ürünü doğrudan eklendiğinde veya güncellendiğinde Table_IslemLog'a yazar
---    (TRIGGER_NESTLEVEL() > 1 kontrolü sayesinde oturum trigger'larının yaptığı stok
---     değişikliklerinde mükerrer log oluşturulmaz.)
 IF OBJECT_ID(N'dbo.trg_Urun_Ekle_Guncelle_Logla', N'TR') IS NOT NULL
     DROP TRIGGER dbo.trg_Urun_Ekle_Guncelle_Logla;
 GO
@@ -210,12 +187,6 @@ BEGIN
 END;
 GO
 
-
-/* ============================================================================
-   BÖLÜM 2: NON-CLUSTERED INDEX'LER (PERFORMANS OPTİMİZASYONU)
-   ============================================================================ */
-
--- 1) Müşteri ad/soyad aramaları ve üyelik özetleri için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_Musteriler_AdSoyad' AND object_id = OBJECT_ID(N'dbo.Table_Musteriler')
@@ -227,7 +198,6 @@ BEGIN
 END;
 GO
 
--- 2) Oyun türü ve masa durumuna göre filtreleme / JOIN performansı için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_Masalar_TurId_Durum' AND object_id = OBJECT_ID(N'dbo.Table_Masalar')
@@ -239,7 +209,6 @@ BEGIN
 END;
 GO
 
--- 3) Kategori bazlı ürün listeleme ve en pahalı ürün analiz sorguları için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_KafeUrunleri_Kategori_Fiyat' AND object_id = OBJECT_ID(N'dbo.Table_KafeUrunleri')
@@ -251,7 +220,6 @@ BEGIN
 END;
 GO
 
--- 4) Müşteri bazlı oturum geçmişi, harcama ve ürün adedi raporları için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_Oturumlar_MusteriId_Tarih' AND object_id = OBJECT_ID(N'dbo.Table_Oturumlar')
@@ -263,7 +231,6 @@ BEGIN
 END;
 GO
 
--- 5) Masa/Oyun Türü ve Ürün bazlı JOIN + analiz raporları için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_Oturumlar_MasaId_UrunId' AND object_id = OBJECT_ID(N'dbo.Table_Oturumlar')
@@ -275,7 +242,6 @@ BEGIN
 END;
 GO
 
--- 6) İşlem loglarının ürün bazlı ve tarihe göre azalan hızlı listelenmesi için
 IF NOT EXISTS (
     SELECT 1 FROM sys.indexes
     WHERE name = N'IX_IslemLog_UrunId_Tarih' AND object_id = OBJECT_ID(N'dbo.Table_IslemLog')

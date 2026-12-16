@@ -1,0 +1,10 @@
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\bin\Release\OyunKafeOtomasyon.exe.config
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\bin\Release\OyunKafeOtomasyon.exe
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\bin\Release\OyunKafeOtomasyon.pdb
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.csproj.AssemblyReference.cache
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.Form1.resources
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.Properties.Resources.resources
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.csproj.GenerateResource.cache
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.csproj.CoreCompileInputs.cache
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.exe
+C:\Users\İrem\Desktop\OyunKafeOtomasyonu\OyunKafeOtomasyon\OyunKafeOtomasyon\obj\Release\OyunKafeOtomasyon.pdb

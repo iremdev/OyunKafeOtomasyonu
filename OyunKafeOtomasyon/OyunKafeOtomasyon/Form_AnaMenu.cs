@@ -9,7 +9,14 @@ namespace OyunKafeOtomasyon
     public partial class Form_AnaMenu : Form
     {
         private Button[] _navButonlari;
+        private UcDashboard _ucDashboard;
         private UcMusteriler _ucMusteriler;
+        private UcOyunTurleri _ucOyunTurleri;
+        private UcMasalar _ucMasalar;
+        private UcKafeUrunleri _ucKafeUrunleri;
+        private UcOturumlar _ucOturumlar;
+        private UcRaporlar _ucRaporlar;
+        private UcIslemLog _ucIslemLog;
 
         public Form_AnaMenu()
         {
@@ -46,8 +53,8 @@ namespace OyunKafeOtomasyon
             SaatiGuncelle();
             tmr_saat.Start();
 
-            // Faz 1 varsayilan acilis modulu: Musteri Yonetimi
-            MusterilerSayfasiniAc();
+            // Tum moduller aktif: acilista canli Dashboard ozeti yuklenir
+            DashboardSayfasiniAc();
         }
 
         private void SaatiGuncelle()
@@ -102,6 +109,24 @@ namespace OyunKafeOtomasyon
             pnl_content.ResumeLayout();
         }
 
+        private void DashboardSayfasiniAc()
+        {
+            if (_ucDashboard == null)
+            {
+                _ucDashboard = new UcDashboard();
+            }
+            else
+            {
+                _ucDashboard.VerileriYenile();
+            }
+
+            SayfaYukle(
+                _ucDashboard,
+                btn_nav_dashboard,
+                "Dashboard",
+                "Oyun kafe genel durum özeti, canlı ciro KPI kartları ve son Trigger logları");
+        }
+
         private void MusterilerSayfasiniAc()
         {
             if (_ucMusteriler == null)
@@ -122,11 +147,7 @@ namespace OyunKafeOtomasyon
 
         private void btn_nav_dashboard_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "Dashboard & Genel Özet",
-                "Toplam müşteri, müsait masa, günlük/toplam ciro ve kritik stok KPI kartları Faz 2 SQL rapor prosedürleri sonrası Faz 3'te bu ekranda aktif edilecektir.",
-                "Planlanan Aşama • Faz 3 (UcDashboard)");
-            SayfaYukle(placeholder, btn_nav_dashboard, "Dashboard", "Oyun kafe genel durum özeti ve anlık metrikler");
+            DashboardSayfasiniAc();
         }
 
         private void btn_nav_musteriler_Click(object sender, EventArgs e)
@@ -136,56 +157,110 @@ namespace OyunKafeOtomasyon
 
         private void btn_nav_oyunturleri_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "Oyun Türleri Yönetimi",
-                "PC Espor, PlayStation 5 VIP, VR ve Yarış Simülatörü gibi oyun türlerinin saatlik ücret CRUD işlemleri Faz 2 SP'leri ile Faz 3'te eklenecektir.",
-                "Planlanan Aşama • Faz 3 (UcOyunTurleri)");
-            SayfaYukle(placeholder, btn_nav_oyunturleri, "Oyun Türleri", "Oyun kategorileri ve saatlik ücret tanımları");
+            if (_ucOyunTurleri == null)
+            {
+                _ucOyunTurleri = new UcOyunTurleri();
+            }
+            else
+            {
+                _ucOyunTurleri.VerileriListele();
+            }
+
+            SayfaYukle(
+                _ucOyunTurleri,
+                btn_nav_oyunturleri,
+                "Oyun Türleri",
+                "Oyun kategorileri ve saatlik ücret tanımları (Stored Procedure CRUD)");
         }
 
         private void btn_nav_masalar_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
+            if (_ucMasalar == null)
+            {
+                _ucMasalar = new UcMasalar();
+            }
+            else
+            {
+                _ucMasalar.VerileriYenile();
+            }
+
+            SayfaYukle(
+                _ucMasalar,
+                btn_nav_masalar,
                 "Masa Yönetimi",
-                "Masaların oyun türüne göre tanımlanması ve Müsait/Dolu/Bakımda durumlarının Stored Procedure ile yönetimi Faz 3'te aktif edilecektir.",
-                "Planlanan Aşama • Faz 3 (UcMasalar)");
-            SayfaYukle(placeholder, btn_nav_masalar, "Masa Yönetimi", "Oyun masaları ve anlık müsaitlik yönetimi");
+                "Oyun masaları, bağlı oyun türleri ve Müsait/Dolu/Bakımda yönetimi");
         }
 
         private void btn_nav_urunler_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "Kafe Ürünleri & Stok Yönetimi",
-                "İçecek, sıcak yemek ve atıştırmalık ürünlerinin fiyat/stok CRUD işlemleri ve Trigger tabanlı otomatik stok loglaması Faz 3'te aktif edilecektir.",
-                "Planlanan Aşama • Faz 3 (UcKafeUrunleri)");
-            SayfaYukle(placeholder, btn_nav_urunler, "Kafe Ürünleri", "Menü ürünleri, fiyat ve stok takibi");
+            if (_ucKafeUrunleri == null)
+            {
+                _ucKafeUrunleri = new UcKafeUrunleri();
+            }
+            else
+            {
+                _ucKafeUrunleri.VerileriListele();
+            }
+
+            SayfaYukle(
+                _ucKafeUrunleri,
+                btn_nav_urunler,
+                "Kafe Ürünleri",
+                "Menü ürünleri, fiyat ve stok takibi (Trigger otomatik loglama destekli)");
         }
 
         private void btn_nav_oturumlar_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "Oturum & Satış İşlemleri",
-                "Müşteri + Masa + Ürün seçimiyle otomatik tutar hesaplayan ve Trigger ile stok düşüp log kaydı oluşturan oturum ekranı Faz 3'te eklenecektir.",
-                "Planlanan Aşama • Faz 3 (UcOturumlar)");
-            SayfaYukle(placeholder, btn_nav_oturumlar, "Oturum & Satış", "Oyun oturumu açma, ürün satışı ve ciro kaydı");
+            if (_ucOturumlar == null)
+            {
+                _ucOturumlar = new UcOturumlar();
+            }
+            else
+            {
+                _ucOturumlar.VerileriYenile();
+            }
+
+            SayfaYukle(
+                _ucOturumlar,
+                btn_nav_oturumlar,
+                "Oturum & Satış",
+                "Oyun oturumu açma, ürün satışı, otomatik tutar hesaplama ve Trigger stok düşümü");
         }
 
         private void btn_nav_raporlar_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "Raporlar & Özel Analiz Sorguları",
-                "En pahalı ürün, en çok ürün satın alan müşteri, en çok oynanan oyun türü ve üyelik bazlı ciro analizleri Faz 3'te tek tıkla çalışacaktır.",
-                "Planlanan Aşama • Faz 3 (UcRaporlar)");
-            SayfaYukle(placeholder, btn_nav_raporlar, "Raporlar & Analiz", "VTYS özel analiz sorguları ve performans raporları");
+            if (_ucRaporlar == null)
+            {
+                _ucRaporlar = new UcRaporlar();
+            }
+            else
+            {
+                _ucRaporlar.AktifRaporuYenile();
+            }
+
+            SayfaYukle(
+                _ucRaporlar,
+                btn_nav_raporlar,
+                "Raporlar & Analiz",
+                "VTYS özel analiz sorguları (En pahalı ürün, en çok ürün alan müşteri, oyun türleri vb.)");
         }
 
         private void btn_nav_loglar_Click(object sender, EventArgs e)
         {
-            Panel placeholder = ThemeHelper.CreatePlaceholderView(
-                "İşlem Logları (Trigger İzleme)",
-                "Table_IslemLog tablosuna Trigger'lar tarafından otomatik kaydedilen satış, stok iade ve ürün güncelleme geçmişi Faz 3'te listelenecektir.",
-                "Planlanan Aşama • Faz 3 (UcIslemLog)");
-            SayfaYukle(placeholder, btn_nav_loglar, "İşlem Logları", "Trigger tarafından oluşturulan otomatik işlem geçmişi");
+            if (_ucIslemLog == null)
+            {
+                _ucIslemLog = new UcIslemLog();
+            }
+            else
+            {
+                _ucIslemLog.LoglariListele();
+            }
+
+            SayfaYukle(
+                _ucIslemLog,
+                btn_nav_loglar,
+                "İşlem Logları",
+                "Trigger tarafından Table_IslemLog tablosuna kaydedilen otomatik işlem geçmişi");
         }
 
         private void btn_nav_cikis_Click(object sender, EventArgs e)

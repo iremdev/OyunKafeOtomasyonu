@@ -1,24 +1,6 @@
-/*
-================================================================================
-  OyunKafeOtomasyonu - Faz 2 (Adım 1 / 4)
-  Dosya: 01_stored_procedure_tum_tablolar.sql
-  Açıklama:
-    Table_Musteriler dışındaki tüm tablolar için CRUD Stored Procedure'leri:
-      - Table_OyunTurleri  (Select, Insert, Update, Delete)
-      - Table_Masalar      (Select, Insert, Update, Delete)
-      - Table_KafeUrunleri (Select, Insert, Update, Delete)
-      - Table_Oturumlar    (Select, Insert, Update, Delete)
-      - Table_IslemLog     (Select - opsiyonel işlem tipi filtreli)
-  Not: SSMS'de bu dosyayı İLK sırada çalıştırınız.
-================================================================================
-*/
-
 USE OyunKafeDB;
 GO
 
-/* ============================================================================
-   1. TABLE_OYUNTURLERI - CRUD STORED PROCEDURE'LERİ
-   ============================================================================ */
 
 IF OBJECT_ID(N'dbo.sp_OyunTuru_Select', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_OyunTuru_Select;
@@ -97,10 +79,6 @@ END;
 GO
 
 
-/* ============================================================================
-   2. TABLE_MASALAR - CRUD STORED PROCEDURE'LERİ
-   ============================================================================ */
-
 IF OBJECT_ID(N'dbo.sp_Masa_Select', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Masa_Select;
 GO
@@ -171,11 +149,6 @@ BEGIN
     WHERE masa_id = @masa_id;
 END;
 GO
-
-
-/* ============================================================================
-   3. TABLE_KAFEURUNLERI - CRUD STORED PROCEDURE'LERİ
-   ============================================================================ */
 
 IF OBJECT_ID(N'dbo.sp_Urun_Select', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Urun_Select;
@@ -260,15 +233,6 @@ BEGIN
     WHERE urun_id = @urun_id;
 END;
 GO
-
-
-/* ============================================================================
-   4. TABLE_OTURUMLAR - CRUD STORED PROCEDURE'LERİ
-   Not: Toplam tutar (saatlik_ucret * sure_saat) + (urun_fiyat * urun_adet)
-        formülüyle sunucu tarafında güvenli biçimde hesaplanır.
-        Stok düşümü/iadesi ve Table_IslemLog kaydı 02_trigger_ve_index_olusturma.sql
-        dosyasındaki Trigger'lar tarafından otomatik yürütülür.
-   ============================================================================ */
 
 IF OBJECT_ID(N'dbo.sp_Oturum_Select', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Oturum_Select;
@@ -424,10 +388,6 @@ BEGIN
 END;
 GO
 
-
-/* ============================================================================
-   5. TABLE_ISLEMLOG - LİSTELEME STORED PROCEDURE'Ü
-   ============================================================================ */
 
 IF OBJECT_ID(N'dbo.sp_IslemLog_Select', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_IslemLog_Select;

@@ -49,11 +49,53 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Controls\UcDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcDashboard.Designer.cs">
+      <DependentUpon>UcDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcIslemLog.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcIslemLog.Designer.cs">
+      <DependentUpon>UcIslemLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcKafeUrunleri.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcKafeUrunleri.Designer.cs">
+      <DependentUpon>UcKafeUrunleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcMasalar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcMasalar.Designer.cs">
+      <DependentUpon>UcMasalar.cs</DependentUpon>
+    </Compile>
     <Compile Include="Controls\UcMusteriler.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Controls\UcMusteriler.Designer.cs">
       <DependentUpon>UcMusteriler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcOturumlar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcOturumlar.Designer.cs">
+      <DependentUpon>UcOturumlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcOyunTurleri.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcOyunTurleri.Designer.cs">
+      <DependentUpon>UcOyunTurleri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UcRaporlar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UcRaporlar.Designer.cs">
+      <DependentUpon>UcRaporlar.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -69,6 +111,7 @@
     </Compile>
     <Compile Include="Helpers\DbHelper.cs" />
     <Compile Include="Helpers\ThemeHelper.cs" />
+    <Compile Include="Helpers\VisualDrawingHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">

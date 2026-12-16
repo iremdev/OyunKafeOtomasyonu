@@ -1,26 +1,6 @@
-/*
-================================================================================
-  OyunKafeOtomasyonu - Faz 2 (Adım 3 / 4)
-  Dosya: 03_raporlama_sorgulari.sql
-  Açıklama:
-    Dashboard KPI özeti ve VTYS özel analiz/raporlama Stored Procedure'leri:
-      1. sp_Rapor_GenelOzet                (Dashboard KPI kartları)
-      2. sp_Rapor_EnPahaliUrun             (En pahalı kafe ürünü)
-      3. sp_Rapor_EnCokUrunAlanMusteri     (En çok ürün satın alan müşteriler)
-      4. sp_Rapor_EnCokOynananOyunTuru     (En çok oynanan oyun türleri)
-      5. sp_Rapor_EnYuksekHarcamaMusteriler(En çok harcama yapan müşteriler)
-      6. sp_Rapor_EnCokSatilanUrunler      (En çok satılan kafe ürünleri)
-      7. sp_Rapor_KritikStokUrunler        (Stoğu kritik eşiğin altındaki ürünler)
-      8. sp_Rapor_UyelikTipineGoreAnaliz   (VIP vs Standart gelir ve kullanım analizi)
-      9. sp_Rapor_KategoriBazliFiyatAnalizi(Kategori bazlı min/ort/max fiyat ve stok)
-  Not: SSMS'de bu dosyayı 02_trigger_ve_index_olusturma.sql'den SONRA çalıştırınız.
-================================================================================
-*/
-
 USE OyunKafeDB;
 GO
 
--- 1) Dashboard Genel Özet (KPI Kartları için tek satırlık özet)
 IF OBJECT_ID(N'dbo.sp_Rapor_GenelOzet', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_GenelOzet;
 GO
@@ -43,7 +23,6 @@ BEGIN
 END;
 GO
 
--- 2) En Pahalı Kafe Ürünü (Eşit fiyatta birden fazla ürün varsa hepsini getirir)
 IF OBJECT_ID(N'dbo.sp_Rapor_EnPahaliUrun', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_EnPahaliUrun;
 GO
@@ -63,7 +42,6 @@ BEGIN
 END;
 GO
 
--- 3) En Çok Ürün Satın Alan Müşteriler
 IF OBJECT_ID(N'dbo.sp_Rapor_EnCokUrunAlanMusteri', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_EnCokUrunAlanMusteri;
 GO
@@ -86,7 +64,6 @@ BEGIN
 END;
 GO
 
--- 4) En Çok Oynanan Oyun Türleri
 IF OBJECT_ID(N'dbo.sp_Rapor_EnCokOynananOyunTuru', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_EnCokOynananOyunTuru;
 GO
@@ -111,7 +88,6 @@ BEGIN
 END;
 GO
 
--- 5) En Yüksek Toplam Harcama Yapan Müşteriler
 IF OBJECT_ID(N'dbo.sp_Rapor_EnYuksekHarcamaMusteriler', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_EnYuksekHarcamaMusteriler;
 GO
@@ -135,7 +111,6 @@ BEGIN
 END;
 GO
 
--- 6) En Çok Satılan Kafe Ürünleri ve Ürün Geliri
 IF OBJECT_ID(N'dbo.sp_Rapor_EnCokSatilanUrunler', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_EnCokSatilanUrunler;
 GO
@@ -159,7 +134,6 @@ BEGIN
 END;
 GO
 
--- 7) Kritik Stok Seviyesindeki Ürünler
 IF OBJECT_ID(N'dbo.sp_Rapor_KritikStokUrunler', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_KritikStokUrunler;
 GO
@@ -186,7 +160,6 @@ BEGIN
 END;
 GO
 
--- 8) Üyelik Tipine Göre (VIP vs Standart) Gelir ve Kullanım Analizi
 IF OBJECT_ID(N'dbo.sp_Rapor_UyelikTipineGoreAnaliz', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_UyelikTipineGoreAnaliz;
 GO
@@ -210,7 +183,6 @@ BEGIN
 END;
 GO
 
--- 9) Kategori Bazlı Fiyat ve Stok Analizi
 IF OBJECT_ID(N'dbo.sp_Rapor_KategoriBazliFiyatAnalizi', N'P') IS NOT NULL
     DROP PROCEDURE dbo.sp_Rapor_KategoriBazliFiyatAnalizi;
 GO

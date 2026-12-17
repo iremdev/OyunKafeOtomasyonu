@@ -70,8 +70,7 @@ namespace OyunKafeOtomasyon.Controls
 
             ThemeHelper.StyleInput(nud_kritik_esik);
             ThemeHelper.StyleButton(btn_yenile, ButtonVariant.Info);
-            ThemeHelper.StyleButton(btn_grafik_goster, ButtonVariant.Secondary);
-            btn_grafik_goster.Font = new Font("Segoe UI", 8.2F, FontStyle.Bold);
+            ThemeHelper.StyleToggleButton(btn_grafik_goster, _grafiklerGorunur);
 
             ThemeHelper.StyleDataGridView(dgv_rapor);
             ThemeHelper.EnableDoubleBuffering(pnl_grafik_oyun);
@@ -193,7 +192,8 @@ namespace OyunKafeOtomasyon.Controls
         {
             _grafiklerGorunur = !_grafiklerGorunur;
             tlp_grafikler.Visible = _grafiklerGorunur;
-            btn_grafik_goster.Text = _grafiklerGorunur ? "📊 Grafikleri Gizle" : "📊 Grafikleri Göster";
+            ThemeHelper.StyleToggleButton(btn_grafik_goster, _grafiklerGorunur);
+            btn_grafik_goster.Text = _grafiklerGorunur ? "Grafikleri Gizle" : "Grafikleri Göster";
         }
 
         private void RaporCalistir(Button secilenBtn, string baslik, string spAdi, bool kritikEsikGonder)

@@ -73,8 +73,8 @@ namespace OyunKafeOtomasyon.Controls
             this.lbl_hosgeldin.Location = new System.Drawing.Point(20, 16);
             this.lbl_hosgeldin.Text = "Canlı Sistem Özeti (Stored Procedure KPI & Trigger İzleme)";
 
-            this.btn_yenile.Location = new System.Drawing.Point(800, 10);
-            this.btn_yenile.Size = new System.Drawing.Size(130, 34);
+            this.btn_yenile.Location = new System.Drawing.Point(784, 10);
+            this.btn_yenile.Size = new System.Drawing.Size(146, 34);
             this.btn_yenile.Text = "VERİLERİ YENİLE";
             this.btn_yenile.Click += new System.EventHandler(this.btn_yenile_Click);
 

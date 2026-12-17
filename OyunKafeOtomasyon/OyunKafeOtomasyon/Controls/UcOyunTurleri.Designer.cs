@@ -293,7 +293,7 @@ namespace OyunKafeOtomasyon.Controls
 
             this.btn_gorunum_degistir.Location = new System.Drawing.Point(165, 8);
             this.btn_gorunum_degistir.Name = "btn_gorunum_degistir";
-            this.btn_gorunum_degistir.Size = new System.Drawing.Size(142, 32);
+            this.btn_gorunum_degistir.Size = new System.Drawing.Size(168, 32);
             this.btn_gorunum_degistir.TabIndex = 6;
             this.btn_gorunum_degistir.Text = "Liste Görünümü";
             this.btn_gorunum_degistir.Click += new System.EventHandler(this.btn_gorunum_degistir_Click);

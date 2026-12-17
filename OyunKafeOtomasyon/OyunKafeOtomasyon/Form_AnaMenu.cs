@@ -53,7 +53,7 @@ namespace OyunKafeOtomasyon
             SaatiGuncelle();
             tmr_saat.Start();
 
-            // Tum moduller aktif: acilista canli Dashboard ozeti yuklenir
+         
             DashboardSayfasiniAc();
         }
 

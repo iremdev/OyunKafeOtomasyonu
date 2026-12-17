@@ -213,10 +213,10 @@ namespace OyunKafeOtomasyon.Controls
             this.pnl_sonuc_header.Controls.Add(this.lbl_rapor_sp);
             this.pnl_sonuc_header.Controls.Add(this.lbl_rapor_baslik);
 
-            this.btn_grafik_goster.Location = new System.Drawing.Point(400, 10);
+            this.btn_grafik_goster.Location = new System.Drawing.Point(400, 8);
             this.btn_grafik_goster.Name = "btn_grafik_goster";
-            this.btn_grafik_goster.Size = new System.Drawing.Size(145, 30);
-            this.btn_grafik_goster.Text = "📊 Grafikleri Gizle";
+            this.btn_grafik_goster.Size = new System.Drawing.Size(166, 32);
+            this.btn_grafik_goster.Text = "Grafikleri Gizle";
             this.btn_grafik_goster.Click += new System.EventHandler(this.btn_grafik_goster_Click);
 
             this.lbl_rapor_baslik.AutoSize = true;

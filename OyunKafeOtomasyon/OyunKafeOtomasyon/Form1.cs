@@ -10,6 +10,8 @@ namespace OyunKafeOtomasyon
         public Form1()
         {
             InitializeComponent();
+            ThemeHelper.StyleButton(btn_baglan, ButtonVariant.Primary);
+            btn_baglan.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
         }
 
         private async void btn_baglan_Click(object sender, EventArgs e)

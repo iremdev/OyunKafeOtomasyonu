@@ -32,8 +32,7 @@ namespace OyunKafeOtomasyon.Controls
             ThemeHelper.StyleButton(btn_temizle, ButtonVariant.Secondary);
             ThemeHelper.StyleButton(btn_yenile, ButtonVariant.Info);
             ThemeHelper.StyleButton(btn_sil, ButtonVariant.Danger);
-            ThemeHelper.StyleButton(btn_gorunum_degistir, ButtonVariant.Info);
-            btn_gorunum_degistir.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
+            ThemeHelper.StyleToggleButton(btn_gorunum_degistir, _kartGorunumuAktif);
 
             ThemeHelper.StyleDataGridView(dgv_oyun_turleri);
             ThemeHelper.EnableDoubleBuffering(flp_tur_kartlari);
@@ -45,17 +44,18 @@ namespace OyunKafeOtomasyon.Controls
         {
             flp_tur_kartlari.Visible = _kartGorunumuAktif;
             dgv_oyun_turleri.Visible = !_kartGorunumuAktif;
+            ThemeHelper.StyleToggleButton(btn_gorunum_degistir, _kartGorunumuAktif);
 
             if (_kartGorunumuAktif)
             {
                 flp_tur_kartlari.BringToFront();
-                btn_gorunum_degistir.Text = "📋 Liste Görünümü";
+                btn_gorunum_degistir.Text = "Liste Görünümü";
                 lbl_liste_baslik.Text = "Oyun Türleri (Kart)";
             }
             else
             {
                 dgv_oyun_turleri.BringToFront();
-                btn_gorunum_degistir.Text = "🃏 Kart Görünümü";
+                btn_gorunum_degistir.Text = "Kart Görünümü";
                 lbl_liste_baslik.Text = "Kayıtlı Oyun Türleri";
             }
         }
@@ -68,8 +68,10 @@ namespace OyunKafeOtomasyon.Controls
             }
 
             int sag = pnl_grid_header.ClientSize.Width;
-            btn_gorunum_degistir.Location = new Point(Math.Max(310, sag - btn_gorunum_degistir.Width), 9);
-            txt_arama.Location = new Point(Math.Max(180, btn_gorunum_degistir.Left - txt_arama.Width - 10), 11);
+            btn_gorunum_degistir.Location = new Point(Math.Max(220, sag - btn_gorunum_degistir.Width), 9);
+            int aramaGenislik = Math.Max(105, Math.Min(185, btn_gorunum_degistir.Left - 210));
+            txt_arama.Width = aramaGenislik;
+            txt_arama.Location = new Point(Math.Max(170, btn_gorunum_degistir.Left - txt_arama.Width - 10), 11);
             lbl_arama.Location = new Point(txt_arama.Left - lbl_arama.Width - 6, 15);
         }
 

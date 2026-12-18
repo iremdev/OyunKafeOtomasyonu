@@ -38,8 +38,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
+              "RelativeDocumentMoniker": "OyunKafeOtomasyon\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
+              "RelativeToolTip": "OyunKafeOtomasyon\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:27:06.094Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
+              "RelativeDocumentMoniker": "OyunKafeOtomasyon\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs [Design]",
+              "RelativeToolTip": "OyunKafeOtomasyon\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T18:25:25.24Z",
+              "EditorCaption": " [Design]"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -77,18 +103,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
-              "RelativeDocumentMoniker": "OyunKafeOtomasyon\\Form1.cs",
-              "ToolTip": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs [Design]",
-              "RelativeToolTip": "OyunKafeOtomasyon\\Form1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T18:25:25.24Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.Designer.cs",
@@ -98,18 +112,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T17:25:23.927Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
-              "RelativeDocumentMoniker": "OyunKafeOtomasyon\\Form1.cs",
-              "ToolTip": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\OyunKafeOtomasyon\\Form1.cs",
-              "RelativeToolTip": "OyunKafeOtomasyon\\Form1.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA5wC0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T17:27:06.094Z"
             },
             {
               "$type": "Document",

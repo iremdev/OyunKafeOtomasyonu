@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\oyunkafeotomasyon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|c:\\users\\\u0130rem\\desktop\\oyunkafeotomasyonu\\oyunkafeotomasyon\\oyunkafeotomasyon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|solutionrelative:oyunkafeotomasyon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|c:\\users\\\u0130rem\\desktop\\oyunkafeotomasyonu\\oyunkafeotomasyon\\oyunkafeotomasyon\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|C:\\Users\\\u0130rem\\Desktop\\OyunKafeOtomasyonu\\OyunKafeOtomasyon\\oyunkafeotomasyon\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B20D7FEE-9C42-4BF6-8CCC-35B91643A3E3}|OyunKafeOtomasyon\\OyunKafeOtomasyon.csproj|solutionrelative:oyunkafeotomasyon\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -97,8 +97,7 @@
               "RelativeToolTip": "OyunKafeOtomasyon\\Form1.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T17:25:23.927Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T17:25:23.927Z"
             },
             {
               "$type": "Document",
@@ -110,8 +109,7 @@
               "RelativeToolTip": "OyunKafeOtomasyon\\Form1.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAA5wC0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T17:27:06.094Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-13T17:27:06.094Z"
             },
             {
               "$type": "Document",

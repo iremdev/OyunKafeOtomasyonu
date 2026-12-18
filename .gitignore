@@ -1,1 +1,23 @@
-/OyunKafeOtomasyon/.vs
+# Visual Studio & .NET Framework build çıktıları
+.vs/
+/OyunKafeOtomasyon/.vs/
+**/bin/
+**/obj/
+
+# Kullanıcıya özel IDE dosyaları
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Derleme ve geçici dosyalar
+*.log
+*.tmp
+*.bak
+~$*
+
+# İşletim sistemi dosyaları
+Thumbs.db
+Desktop.ini
+.DS_Store

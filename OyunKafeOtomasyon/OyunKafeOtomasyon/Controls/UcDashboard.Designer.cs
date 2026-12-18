@@ -15,70 +15,96 @@ namespace OyunKafeOtomasyon.Controls
 
         private void InitializeComponent()
         {
-            this.pnl_top = new System.Windows.Forms.Panel();
-            this.lbl_hosgeldin = new System.Windows.Forms.Label();
+            this.components = new System.ComponentModel.Container();
+            this.pnl_root = new System.Windows.Forms.Panel();
+            this.pnl_welcome = new System.Windows.Forms.Panel();
+            this.lbl_merhaba = new System.Windows.Forms.Label();
+            this.lbl_hosgeldiniz = new System.Windows.Forms.Label();
+            this.pnl_saat_rozet = new System.Windows.Forms.Panel();
             this.btn_yenile = new System.Windows.Forms.Button();
             this.tlp_kpi = new System.Windows.Forms.TableLayoutPanel();
-            this.pnl_k1 = new System.Windows.Forms.Panel();
-            this.pnl_k1_bar = new System.Windows.Forms.Panel();
-            this.lbl_k1_baslik = new System.Windows.Forms.Label();
-            this.lbl_k1_deger = new System.Windows.Forms.Label();
-            this.lbl_k1_alt = new System.Windows.Forms.Label();
-            this.pnl_k2 = new System.Windows.Forms.Panel();
-            this.pnl_k2_bar = new System.Windows.Forms.Panel();
-            this.lbl_k2_baslik = new System.Windows.Forms.Label();
-            this.lbl_k2_deger = new System.Windows.Forms.Label();
-            this.lbl_k2_alt = new System.Windows.Forms.Label();
-            this.pnl_k3 = new System.Windows.Forms.Panel();
-            this.pnl_k3_bar = new System.Windows.Forms.Panel();
-            this.lbl_k3_baslik = new System.Windows.Forms.Label();
-            this.lbl_k3_deger = new System.Windows.Forms.Label();
-            this.lbl_k3_alt = new System.Windows.Forms.Label();
-            this.pnl_k4 = new System.Windows.Forms.Panel();
-            this.pnl_k4_bar = new System.Windows.Forms.Panel();
-            this.lbl_k4_baslik = new System.Windows.Forms.Label();
-            this.lbl_k4_deger = new System.Windows.Forms.Label();
-            this.lbl_k4_alt = new System.Windows.Forms.Label();
-            this.tlp_grids = new System.Windows.Forms.TableLayoutPanel();
-            this.pnl_sol_card = new System.Windows.Forms.Panel();
-            this.lbl_sol_baslik = new System.Windows.Forms.Label();
-            this.dgv_oyun_ozet = new System.Windows.Forms.DataGridView();
-            this.pnl_sag_card = new System.Windows.Forms.Panel();
-            this.lbl_sag_baslik = new System.Windows.Forms.Label();
-            this.dgv_son_loglar = new System.Windows.Forms.DataGridView();
+            this.pnl_kpi_gelir = new System.Windows.Forms.Panel();
+            this.pnl_kpi_musteri = new System.Windows.Forms.Panel();
+            this.pnl_kpi_masa = new System.Windows.Forms.Panel();
+            this.pnl_kpi_oturum = new System.Windows.Forms.Panel();
+            this.tlp_middle = new System.Windows.Forms.TableLayoutPanel();
+            this.pnl_masalar_card = new System.Windows.Forms.Panel();
+            this.pnl_masalar_header = new System.Windows.Forms.Panel();
+            this.lbl_masalar_baslik = new System.Windows.Forms.Label();
+            this.lbl_masalar_yonet = new System.Windows.Forms.Label();
+            this.flp_masalar = new System.Windows.Forms.FlowLayoutPanel();
+            this.pnl_aktivite_card = new System.Windows.Forms.Panel();
+            this.pnl_aktivite_header = new System.Windows.Forms.Panel();
+            this.lbl_aktivite_baslik = new System.Windows.Forms.Label();
+            this.lbl_tumunu_gor = new System.Windows.Forms.Label();
+            this.pnl_aktivite_liste = new System.Windows.Forms.Panel();
+            this.tlp_bottom = new System.Windows.Forms.TableLayoutPanel();
+            this.pnl_gelir_grafik = new System.Windows.Forms.Panel();
+            this.pnl_oyun_turleri = new System.Windows.Forms.Panel();
+            this.tmr_canli_saat = new System.Windows.Forms.Timer(this.components);
 
-            this.pnl_top.SuspendLayout();
+            this.pnl_root.SuspendLayout();
+            this.pnl_welcome.SuspendLayout();
             this.tlp_kpi.SuspendLayout();
-            this.pnl_k1.SuspendLayout();
-            this.pnl_k2.SuspendLayout();
-            this.pnl_k3.SuspendLayout();
-            this.pnl_k4.SuspendLayout();
-            this.tlp_grids.SuspendLayout();
-            this.pnl_sol_card.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_oyun_ozet)).BeginInit();
-            this.pnl_sag_card.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_son_loglar)).BeginInit();
+            this.tlp_middle.SuspendLayout();
+            this.pnl_masalar_card.SuspendLayout();
+            this.pnl_masalar_header.SuspendLayout();
+            this.pnl_aktivite_card.SuspendLayout();
+            this.pnl_aktivite_header.SuspendLayout();
+            this.tlp_bottom.SuspendLayout();
             this.SuspendLayout();
 
-            // pnl_top
-            this.pnl_top.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnl_top.Height = 52;
-            this.pnl_top.Padding = new System.Windows.Forms.Padding(20, 12, 20, 0);
-            this.pnl_top.Controls.Add(this.btn_yenile);
-            this.pnl_top.Controls.Add(this.lbl_hosgeldin);
+            // 
+            // pnl_root (Responsive tasiyici)
+            // 
+            this.pnl_root.AutoScroll = true;
+            this.pnl_root.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_root.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_root.Padding = new System.Windows.Forms.Padding(16, 10, 16, 14);
+            this.pnl_root.Controls.Add(this.tlp_bottom);
+            this.pnl_root.Controls.Add(this.tlp_middle);
+            this.pnl_root.Controls.Add(this.tlp_kpi);
+            this.pnl_root.Controls.Add(this.pnl_welcome);
 
-            this.lbl_hosgeldin.AutoSize = true;
-            this.lbl_hosgeldin.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lbl_hosgeldin.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
-            this.lbl_hosgeldin.Location = new System.Drawing.Point(20, 16);
-            this.lbl_hosgeldin.Text = "Canlı Sistem Özeti (Stored Procedure KPI & Trigger İzleme)";
+            // 
+            // pnl_welcome (Ust Karsilama Satiri)
+            // 
+            this.pnl_welcome.BackColor = System.Drawing.Color.Transparent;
+            this.pnl_welcome.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_welcome.Height = 64;
+            this.pnl_welcome.Controls.Add(this.btn_yenile);
+            this.pnl_welcome.Controls.Add(this.pnl_saat_rozet);
+            this.pnl_welcome.Controls.Add(this.lbl_hosgeldiniz);
+            this.pnl_welcome.Controls.Add(this.lbl_merhaba);
 
-            this.btn_yenile.Location = new System.Drawing.Point(784, 10);
-            this.btn_yenile.Size = new System.Drawing.Size(146, 34);
-            this.btn_yenile.Text = "VERİLERİ YENİLE";
+            this.lbl_merhaba.AutoSize = true;
+            this.lbl_merhaba.Font = new System.Drawing.Font("Segoe UI", 16.5F, System.Drawing.FontStyle.Bold);
+            this.lbl_merhaba.ForeColor = System.Drawing.Color.FromArgb(245, 246, 252);
+            this.lbl_merhaba.Location = new System.Drawing.Point(6, 4);
+            this.lbl_merhaba.Text = "Merhaba İrem! 👋";
+
+            this.lbl_hosgeldiniz.AutoSize = true;
+            this.lbl_hosgeldiniz.Font = new System.Drawing.Font("Segoe UI", 9.2F, System.Drawing.FontStyle.Regular);
+            this.lbl_hosgeldiniz.ForeColor = System.Drawing.Color.FromArgb(158, 168, 194);
+            this.lbl_hosgeldiniz.Location = new System.Drawing.Point(8, 36);
+            this.lbl_hosgeldiniz.Text = "Oyun Kafe Otomasyon Sistemine Hoş Geldiniz.";
+
+            this.pnl_saat_rozet.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_saat_rozet.Location = new System.Drawing.Point(560, 12);
+            this.pnl_saat_rozet.Name = "pnl_saat_rozet";
+            this.pnl_saat_rozet.Size = new System.Drawing.Size(242, 38);
+            this.pnl_saat_rozet.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_saat_rozet_Paint);
+
+            this.btn_yenile.Location = new System.Drawing.Point(812, 13);
+            this.btn_yenile.Name = "btn_yenile";
+            this.btn_yenile.Size = new System.Drawing.Size(110, 36);
+            this.btn_yenile.Text = "↻ Yenile";
             this.btn_yenile.Click += new System.EventHandler(this.btn_yenile_Click);
 
-            // tlp_kpi
+            // 
+            // tlp_kpi (4 KPI Karti)
+            // 
+            this.tlp_kpi.BackColor = System.Drawing.Color.Transparent;
             this.tlp_kpi.ColumnCount = 4;
             this.tlp_kpi.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
             this.tlp_kpi.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
@@ -88,239 +114,194 @@ namespace OyunKafeOtomasyon.Controls
             this.tlp_kpi.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             this.tlp_kpi.Dock = System.Windows.Forms.DockStyle.Top;
             this.tlp_kpi.Height = 114;
-            this.tlp_kpi.Padding = new System.Windows.Forms.Padding(16, 10, 16, 10);
-            this.tlp_kpi.Controls.Add(this.pnl_k1, 0, 0);
-            this.tlp_kpi.Controls.Add(this.pnl_k2, 1, 0);
-            this.tlp_kpi.Controls.Add(this.pnl_k3, 2, 0);
-            this.tlp_kpi.Controls.Add(this.pnl_k4, 3, 0);
+            this.tlp_kpi.Padding = new System.Windows.Forms.Padding(0, 4, 0, 6);
+            this.tlp_kpi.Controls.Add(this.pnl_kpi_gelir, 0, 0);
+            this.tlp_kpi.Controls.Add(this.pnl_kpi_musteri, 1, 0);
+            this.tlp_kpi.Controls.Add(this.pnl_kpi_masa, 2, 0);
+            this.tlp_kpi.Controls.Add(this.pnl_kpi_oturum, 3, 0);
 
-            // KPI 1: Toplam Ciro
-            this.pnl_k1.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_k1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_k1.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_k1.Controls.Add(this.lbl_k1_alt);
-            this.pnl_k1.Controls.Add(this.lbl_k1_deger);
-            this.pnl_k1.Controls.Add(this.lbl_k1_baslik);
-            this.pnl_k1.Controls.Add(this.pnl_k1_bar);
+            this.pnl_kpi_gelir.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_kpi_gelir.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_kpi_gelir.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_kpi_gelir.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_kpi_gelir_Paint);
 
-            this.pnl_k1_bar.BackColor = System.Drawing.Color.FromArgb(0, 184, 148);
-            this.pnl_k1_bar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnl_k1_bar.Width = 5;
+            this.pnl_kpi_musteri.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_kpi_musteri.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_kpi_musteri.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_kpi_musteri.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_kpi_musteri_Paint);
 
-            this.lbl_k1_baslik.AutoSize = true;
-            this.lbl_k1_baslik.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k1_baslik.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
-            this.lbl_k1_baslik.Location = new System.Drawing.Point(16, 10);
-            this.lbl_k1_baslik.Text = "TOPLAM CİRO";
+            this.pnl_kpi_masa.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_kpi_masa.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_kpi_masa.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_kpi_masa.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_kpi_masa_Paint);
 
-            this.lbl_k1_deger.AutoSize = true;
-            this.lbl_k1_deger.Font = new System.Drawing.Font("Segoe UI", 16.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k1_deger.ForeColor = System.Drawing.Color.FromArgb(0, 184, 148);
-            this.lbl_k1_deger.Location = new System.Drawing.Point(16, 30);
-            this.lbl_k1_deger.Text = "0,00 TL";
+            this.pnl_kpi_oturum.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_kpi_oturum.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_kpi_oturum.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_kpi_oturum.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_kpi_oturum_Paint);
 
-            this.lbl_k1_alt.AutoSize = true;
-            this.lbl_k1_alt.Font = new System.Drawing.Font("Segoe UI", 8.2F, System.Drawing.FontStyle.Regular);
-            this.lbl_k1_alt.ForeColor = System.Drawing.Color.FromArgb(130, 144, 165);
-            this.lbl_k1_alt.Location = new System.Drawing.Point(16, 62);
-            this.lbl_k1_alt.Text = "0 tamamlanan oturum";
+            // 
+            // tlp_middle (Sol %65 Masa Durumlari | Sag %35 Son Aktiviteler)
+            // 
+            this.tlp_middle.BackColor = System.Drawing.Color.Transparent;
+            this.tlp_middle.ColumnCount = 2;
+            this.tlp_middle.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 65F));
+            this.tlp_middle.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 35F));
+            this.tlp_middle.RowCount = 1;
+            this.tlp_middle.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlp_middle.Dock = System.Windows.Forms.DockStyle.Top;
+            this.tlp_middle.Height = 224;
+            this.tlp_middle.Padding = new System.Windows.Forms.Padding(0, 2, 0, 6);
+            this.tlp_middle.Controls.Add(this.pnl_masalar_card, 0, 0);
+            this.tlp_middle.Controls.Add(this.pnl_aktivite_card, 1, 0);
 
-            // KPI 2: Musteriler
-            this.pnl_k2.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_k2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_k2.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_k2.Controls.Add(this.lbl_k2_alt);
-            this.pnl_k2.Controls.Add(this.lbl_k2_deger);
-            this.pnl_k2.Controls.Add(this.lbl_k2_baslik);
-            this.pnl_k2.Controls.Add(this.pnl_k2_bar);
+            // Masa Durumlari Karti
+            this.pnl_masalar_card.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_masalar_card.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_masalar_card.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_masalar_card.Padding = new System.Windows.Forms.Padding(14, 10, 14, 12);
+            this.pnl_masalar_card.Controls.Add(this.flp_masalar);
+            this.pnl_masalar_card.Controls.Add(this.pnl_masalar_header);
+            this.pnl_masalar_card.Paint += new System.Windows.Forms.PaintEventHandler(this.CardContainer_Paint);
 
-            this.pnl_k2_bar.BackColor = System.Drawing.Color.FromArgb(108, 92, 231);
-            this.pnl_k2_bar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnl_k2_bar.Width = 5;
+            this.pnl_masalar_header.BackColor = System.Drawing.Color.Transparent;
+            this.pnl_masalar_header.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_masalar_header.Height = 32;
+            this.pnl_masalar_header.Controls.Add(this.lbl_masalar_yonet);
+            this.pnl_masalar_header.Controls.Add(this.lbl_masalar_baslik);
 
-            this.lbl_k2_baslik.AutoSize = true;
-            this.lbl_k2_baslik.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k2_baslik.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
-            this.lbl_k2_baslik.Location = new System.Drawing.Point(16, 10);
-            this.lbl_k2_baslik.Text = "KAYITLI MÜŞTERİ";
+            this.lbl_masalar_baslik.AutoSize = true;
+            this.lbl_masalar_baslik.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lbl_masalar_baslik.ForeColor = System.Drawing.Color.FromArgb(245, 246, 252);
+            this.lbl_masalar_baslik.Location = new System.Drawing.Point(2, 4);
+            this.lbl_masalar_baslik.Text = "🖥️  Masa Durumları";
 
-            this.lbl_k2_deger.AutoSize = true;
-            this.lbl_k2_deger.Font = new System.Drawing.Font("Segoe UI", 16.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k2_deger.ForeColor = System.Drawing.Color.FromArgb(245, 246, 250);
-            this.lbl_k2_deger.Location = new System.Drawing.Point(16, 30);
-            this.lbl_k2_deger.Text = "0";
+            this.lbl_masalar_yonet.AutoSize = true;
+            this.lbl_masalar_yonet.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbl_masalar_yonet.Font = new System.Drawing.Font("Segoe UI", 8.8F, System.Drawing.FontStyle.Bold);
+            this.lbl_masalar_yonet.ForeColor = System.Drawing.Color.FromArgb(155, 130, 255);
+            this.lbl_masalar_yonet.Location = new System.Drawing.Point(450, 7);
+            this.lbl_masalar_yonet.Text = "Masa Planı →";
+            this.lbl_masalar_yonet.Click += new System.EventHandler(this.lbl_masalar_yonet_Click);
 
-            this.lbl_k2_alt.AutoSize = true;
-            this.lbl_k2_alt.Font = new System.Drawing.Font("Segoe UI", 8.2F, System.Drawing.FontStyle.Regular);
-            this.lbl_k2_alt.ForeColor = System.Drawing.Color.FromArgb(130, 144, 165);
-            this.lbl_k2_alt.Location = new System.Drawing.Point(16, 62);
-            this.lbl_k2_alt.Text = "0 VIP üye";
+            this.flp_masalar.AutoScroll = true;
+            this.flp_masalar.BackColor = System.Drawing.Color.FromArgb(24, 28, 52);
+            this.flp_masalar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.flp_masalar.Padding = new System.Windows.Forms.Padding(2, 4, 2, 2);
 
-            // KPI 3: Masalar
-            this.pnl_k3.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_k3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_k3.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_k3.Controls.Add(this.lbl_k3_alt);
-            this.pnl_k3.Controls.Add(this.lbl_k3_deger);
-            this.pnl_k3.Controls.Add(this.lbl_k3_baslik);
-            this.pnl_k3.Controls.Add(this.pnl_k3_bar);
+            // Son Aktiviteler Karti
+            this.pnl_aktivite_card.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_aktivite_card.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_aktivite_card.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_aktivite_card.Padding = new System.Windows.Forms.Padding(14, 10, 14, 12);
+            this.pnl_aktivite_card.Controls.Add(this.pnl_aktivite_liste);
+            this.pnl_aktivite_card.Controls.Add(this.pnl_aktivite_header);
+            this.pnl_aktivite_card.Paint += new System.Windows.Forms.PaintEventHandler(this.CardContainer_Paint);
 
-            this.pnl_k3_bar.BackColor = System.Drawing.Color.FromArgb(0, 210, 167);
-            this.pnl_k3_bar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnl_k3_bar.Width = 5;
+            this.pnl_aktivite_header.BackColor = System.Drawing.Color.Transparent;
+            this.pnl_aktivite_header.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnl_aktivite_header.Height = 32;
+            this.pnl_aktivite_header.Controls.Add(this.lbl_tumunu_gor);
+            this.pnl_aktivite_header.Controls.Add(this.lbl_aktivite_baslik);
 
-            this.lbl_k3_baslik.AutoSize = true;
-            this.lbl_k3_baslik.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k3_baslik.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
-            this.lbl_k3_baslik.Location = new System.Drawing.Point(16, 10);
-            this.lbl_k3_baslik.Text = "MÜSAİT MASALAR";
+            this.lbl_aktivite_baslik.AutoSize = true;
+            this.lbl_aktivite_baslik.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            this.lbl_aktivite_baslik.ForeColor = System.Drawing.Color.FromArgb(245, 246, 252);
+            this.lbl_aktivite_baslik.Location = new System.Drawing.Point(2, 4);
+            this.lbl_aktivite_baslik.Text = "⚡ Son Aktiviteler";
 
-            this.lbl_k3_deger.AutoSize = true;
-            this.lbl_k3_deger.Font = new System.Drawing.Font("Segoe UI", 16.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k3_deger.ForeColor = System.Drawing.Color.FromArgb(245, 246, 250);
-            this.lbl_k3_deger.Location = new System.Drawing.Point(16, 30);
-            this.lbl_k3_deger.Text = "0 / 0";
+            this.lbl_tumunu_gor.AutoSize = true;
+            this.lbl_tumunu_gor.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lbl_tumunu_gor.Font = new System.Drawing.Font("Segoe UI", 8.8F, System.Drawing.FontStyle.Bold);
+            this.lbl_tumunu_gor.ForeColor = System.Drawing.Color.FromArgb(155, 130, 255);
+            this.lbl_tumunu_gor.Location = new System.Drawing.Point(190, 7);
+            this.lbl_tumunu_gor.Text = "Tümünü Gör →";
+            this.lbl_tumunu_gor.Click += new System.EventHandler(this.lbl_tumunu_gor_Click);
 
-            this.lbl_k3_alt.AutoSize = true;
-            this.lbl_k3_alt.Font = new System.Drawing.Font("Segoe UI", 8.2F, System.Drawing.FontStyle.Regular);
-            this.lbl_k3_alt.ForeColor = System.Drawing.Color.FromArgb(130, 144, 165);
-            this.lbl_k3_alt.Location = new System.Drawing.Point(16, 62);
-            this.lbl_k3_alt.Text = "Anlık kapasite durumu";
+            this.pnl_aktivite_liste.BackColor = System.Drawing.Color.FromArgb(24, 28, 52);
+            this.pnl_aktivite_liste.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_aktivite_liste.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_aktivite_liste_Paint);
 
-            // KPI 4: Kritik Stok & Log
-            this.pnl_k4.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_k4.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_k4.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_k4.Controls.Add(this.lbl_k4_alt);
-            this.pnl_k4.Controls.Add(this.lbl_k4_deger);
-            this.pnl_k4.Controls.Add(this.lbl_k4_baslik);
-            this.pnl_k4.Controls.Add(this.pnl_k4_bar);
+            // 
+            // tlp_bottom (Sol %55 Gelir Grafigi | Sag %45 En Cok Tercih Edilen Oyun Turleri)
+            // 
+            this.tlp_bottom.BackColor = System.Drawing.Color.Transparent;
+            this.tlp_bottom.ColumnCount = 2;
+            this.tlp_bottom.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 55F));
+            this.tlp_bottom.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 45F));
+            this.tlp_bottom.RowCount = 1;
+            this.tlp_bottom.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlp_bottom.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tlp_bottom.MinimumSize = new System.Drawing.Size(0, 210);
+            this.tlp_bottom.Padding = new System.Windows.Forms.Padding(0, 2, 0, 2);
+            this.tlp_bottom.Controls.Add(this.pnl_gelir_grafik, 0, 0);
+            this.tlp_bottom.Controls.Add(this.pnl_oyun_turleri, 1, 0);
 
-            this.pnl_k4_bar.BackColor = System.Drawing.Color.FromArgb(217, 119, 6);
-            this.pnl_k4_bar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.pnl_k4_bar.Width = 5;
+            this.pnl_gelir_grafik.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_gelir_grafik.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_gelir_grafik.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_gelir_grafik.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_gelir_grafik_Paint);
 
-            this.lbl_k4_baslik.AutoSize = true;
-            this.lbl_k4_baslik.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k4_baslik.ForeColor = System.Drawing.Color.FromArgb(164, 176, 190);
-            this.lbl_k4_baslik.Location = new System.Drawing.Point(16, 10);
-            this.lbl_k4_baslik.Text = "KRİTİK STOK (≤ 30)";
+            this.pnl_oyun_turleri.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.pnl_oyun_turleri.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnl_oyun_turleri.Margin = new System.Windows.Forms.Padding(5);
+            this.pnl_oyun_turleri.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl_oyun_turleri_Paint);
 
-            this.lbl_k4_deger.AutoSize = true;
-            this.lbl_k4_deger.Font = new System.Drawing.Font("Segoe UI", 16.5F, System.Drawing.FontStyle.Bold);
-            this.lbl_k4_deger.ForeColor = System.Drawing.Color.FromArgb(234, 138, 20);
-            this.lbl_k4_deger.Location = new System.Drawing.Point(16, 30);
-            this.lbl_k4_deger.Text = "0 Ürün";
+            // 
+            // tmr_canli_saat
+            // 
+            this.tmr_canli_saat.Interval = 1000;
+            this.tmr_canli_saat.Tick += new System.EventHandler(this.tmr_canli_saat_Tick);
 
-            this.lbl_k4_alt.AutoSize = true;
-            this.lbl_k4_alt.Font = new System.Drawing.Font("Segoe UI", 8.2F, System.Drawing.FontStyle.Regular);
-            this.lbl_k4_alt.ForeColor = System.Drawing.Color.FromArgb(130, 144, 165);
-            this.lbl_k4_alt.Location = new System.Drawing.Point(16, 62);
-            this.lbl_k4_alt.Text = "0 Trigger log kaydı";
-
-            // tlp_grids
-            this.tlp_grids.ColumnCount = 2;
-            this.tlp_grids.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlp_grids.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tlp_grids.RowCount = 1;
-            this.tlp_grids.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tlp_grids.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tlp_grids.Padding = new System.Windows.Forms.Padding(16, 4, 16, 16);
-            this.tlp_grids.Controls.Add(this.pnl_sol_card, 0, 0);
-            this.tlp_grids.Controls.Add(this.pnl_sag_card, 1, 0);
-
-            // Sol Kart: Oyun Turleri Performansi
-            this.pnl_sol_card.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_sol_card.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_sol_card.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_sol_card.Padding = new System.Windows.Forms.Padding(14);
-            this.pnl_sol_card.Controls.Add(this.dgv_oyun_ozet);
-            this.pnl_sol_card.Controls.Add(this.lbl_sol_baslik);
-
-            this.lbl_sol_baslik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lbl_sol_baslik.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lbl_sol_baslik.ForeColor = System.Drawing.Color.FromArgb(245, 246, 250);
-            this.lbl_sol_baslik.Height = 34;
-            this.lbl_sol_baslik.Text = "🎮  En Çok Oynanan Oyun Türleri";
-
-            this.dgv_oyun_ozet.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dgv_oyun_ozet.Name = "dgv_oyun_ozet";
-
-            // Sag Kart: Son Trigger Loglari
-            this.pnl_sag_card.BackColor = System.Drawing.Color.FromArgb(27, 34, 50);
-            this.pnl_sag_card.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnl_sag_card.Margin = new System.Windows.Forms.Padding(6);
-            this.pnl_sag_card.Padding = new System.Windows.Forms.Padding(14);
-            this.pnl_sag_card.Controls.Add(this.dgv_son_loglar);
-            this.pnl_sag_card.Controls.Add(this.lbl_sag_baslik);
-
-            this.lbl_sag_baslik.Dock = System.Windows.Forms.DockStyle.Top;
-            this.lbl_sag_baslik.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lbl_sag_baslik.ForeColor = System.Drawing.Color.FromArgb(245, 246, 250);
-            this.lbl_sag_baslik.Height = 34;
-            this.lbl_sag_baslik.Text = "📜  Son Trigger İşlem Logları";
-
-            this.dgv_son_loglar.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dgv_son_loglar.Name = "dgv_son_loglar";
-
+            // 
             // UcDashboard
-            this.BackColor = System.Drawing.Color.FromArgb(18, 22, 33);
-            this.Controls.Add(this.tlp_grids);
-            this.Controls.Add(this.tlp_kpi);
-            this.Controls.Add(this.pnl_top);
+            // 
+            this.BackColor = System.Drawing.Color.FromArgb(15, 18, 30);
+            this.Controls.Add(this.pnl_root);
             this.Name = "UcDashboard";
-            this.Size = new System.Drawing.Size(960, 620);
+            this.Size = new System.Drawing.Size(960, 640);
             this.Load += new System.EventHandler(this.UcDashboard_Load);
 
-            this.pnl_top.ResumeLayout(false);
-            this.pnl_top.PerformLayout();
+            this.pnl_root.ResumeLayout(false);
+            this.pnl_welcome.ResumeLayout(false);
+            this.pnl_welcome.PerformLayout();
             this.tlp_kpi.ResumeLayout(false);
-            this.pnl_k1.ResumeLayout(false);
-            this.pnl_k1.PerformLayout();
-            this.pnl_k2.ResumeLayout(false);
-            this.pnl_k2.PerformLayout();
-            this.pnl_k3.ResumeLayout(false);
-            this.pnl_k3.PerformLayout();
-            this.pnl_k4.ResumeLayout(false);
-            this.pnl_k4.PerformLayout();
-            this.tlp_grids.ResumeLayout(false);
-            this.pnl_sol_card.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_oyun_ozet)).EndInit();
-            this.pnl_sag_card.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dgv_son_loglar)).EndInit();
+            this.tlp_middle.ResumeLayout(false);
+            this.pnl_masalar_card.ResumeLayout(false);
+            this.pnl_masalar_header.ResumeLayout(false);
+            this.pnl_masalar_header.PerformLayout();
+            this.pnl_aktivite_card.ResumeLayout(false);
+            this.pnl_aktivite_header.ResumeLayout(false);
+            this.pnl_aktivite_header.PerformLayout();
+            this.tlp_bottom.ResumeLayout(false);
             this.ResumeLayout(false);
         }
 
-        private System.Windows.Forms.Panel pnl_top;
-        private System.Windows.Forms.Label lbl_hosgeldin;
+        private System.Windows.Forms.Panel pnl_root;
+        private System.Windows.Forms.Panel pnl_welcome;
+        private System.Windows.Forms.Label lbl_merhaba;
+        private System.Windows.Forms.Label lbl_hosgeldiniz;
+        private System.Windows.Forms.Panel pnl_saat_rozet;
         private System.Windows.Forms.Button btn_yenile;
         private System.Windows.Forms.TableLayoutPanel tlp_kpi;
-        private System.Windows.Forms.Panel pnl_k1;
-        private System.Windows.Forms.Panel pnl_k1_bar;
-        private System.Windows.Forms.Label lbl_k1_baslik;
-        private System.Windows.Forms.Label lbl_k1_deger;
-        private System.Windows.Forms.Label lbl_k1_alt;
-        private System.Windows.Forms.Panel pnl_k2;
-        private System.Windows.Forms.Panel pnl_k2_bar;
-        private System.Windows.Forms.Label lbl_k2_baslik;
-        private System.Windows.Forms.Label lbl_k2_deger;
-        private System.Windows.Forms.Label lbl_k2_alt;
-        private System.Windows.Forms.Panel pnl_k3;
-        private System.Windows.Forms.Panel pnl_k3_bar;
-        private System.Windows.Forms.Label lbl_k3_baslik;
-        private System.Windows.Forms.Label lbl_k3_deger;
-        private System.Windows.Forms.Label lbl_k3_alt;
-        private System.Windows.Forms.Panel pnl_k4;
-        private System.Windows.Forms.Panel pnl_k4_bar;
-        private System.Windows.Forms.Label lbl_k4_baslik;
-        private System.Windows.Forms.Label lbl_k4_deger;
-        private System.Windows.Forms.Label lbl_k4_alt;
-        private System.Windows.Forms.TableLayoutPanel tlp_grids;
-        private System.Windows.Forms.Panel pnl_sol_card;
-        private System.Windows.Forms.Label lbl_sol_baslik;
-        private System.Windows.Forms.DataGridView dgv_oyun_ozet;
-        private System.Windows.Forms.Panel pnl_sag_card;
-        private System.Windows.Forms.Label lbl_sag_baslik;
-        private System.Windows.Forms.DataGridView dgv_son_loglar;
+        private System.Windows.Forms.Panel pnl_kpi_gelir;
+        private System.Windows.Forms.Panel pnl_kpi_musteri;
+        private System.Windows.Forms.Panel pnl_kpi_masa;
+        private System.Windows.Forms.Panel pnl_kpi_oturum;
+        private System.Windows.Forms.TableLayoutPanel tlp_middle;
+        private System.Windows.Forms.Panel pnl_masalar_card;
+        private System.Windows.Forms.Panel pnl_masalar_header;
+        private System.Windows.Forms.Label lbl_masalar_baslik;
+        private System.Windows.Forms.Label lbl_masalar_yonet;
+        private System.Windows.Forms.FlowLayoutPanel flp_masalar;
+        private System.Windows.Forms.Panel pnl_aktivite_card;
+        private System.Windows.Forms.Panel pnl_aktivite_header;
+        private System.Windows.Forms.Label lbl_aktivite_baslik;
+        private System.Windows.Forms.Label lbl_tumunu_gor;
+        private System.Windows.Forms.Panel pnl_aktivite_liste;
+        private System.Windows.Forms.TableLayoutPanel tlp_bottom;
+        private System.Windows.Forms.Panel pnl_gelir_grafik;
+        private System.Windows.Forms.Panel pnl_oyun_turleri;
+        private System.Windows.Forms.Timer tmr_canli_saat;
     }
 }

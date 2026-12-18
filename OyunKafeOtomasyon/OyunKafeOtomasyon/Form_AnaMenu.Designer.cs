@@ -94,15 +94,15 @@
             this.pnl_nav_container.Controls.Add(this.btn_nav_musteriler);
             this.pnl_nav_container.Controls.Add(this.btn_nav_dashboard);
 
-            this.pnl_active_indicator.BackColor = System.Drawing.Color.FromArgb(0, 184, 148);
-            this.pnl_active_indicator.Location = new System.Drawing.Point(0, 58);
-            this.pnl_active_indicator.Size = new System.Drawing.Size(4, 46);
+            this.pnl_active_indicator.BackColor = System.Drawing.Color.FromArgb(148, 108, 255);
+            this.pnl_active_indicator.Location = new System.Drawing.Point(3, 21);
+            this.pnl_active_indicator.Size = new System.Drawing.Size(4, 28);
 
             
             this.btn_nav_dashboard.Dock = System.Windows.Forms.DockStyle.Top;
             this.btn_nav_dashboard.Height = 46;
             this.btn_nav_dashboard.Name = "btn_nav_dashboard";
-            this.btn_nav_dashboard.Text = "📊   Dashboard";
+            this.btn_nav_dashboard.Text = "🏠   Ana Sayfa";
             this.btn_nav_dashboard.Click += new System.EventHandler(this.btn_nav_dashboard_Click);
 
             this.btn_nav_musteriler.Dock = System.Windows.Forms.DockStyle.Top;
